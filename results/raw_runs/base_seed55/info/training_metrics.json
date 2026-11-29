@@ -1,0 +1,9 @@
+{
+  "condition": "base",
+  "seed": 55,
+  "total_timesteps": 2000000,
+  "training_time_seconds": 2588.735243412986,
+  "steps_per_second": 772.5780398319922,
+  "gpu": "NVIDIA RTX 4000 Ada Generation (20 GB VRAM)",
+  "cuda_version": "13.0"
+}
