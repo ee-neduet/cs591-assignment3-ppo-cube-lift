@@ -1,0 +1,31 @@
+{
+  "condition": "gamma_low",
+  "seed": 33,
+  "total_timesteps": 2000000,
+  "num_parallel_envs": 16,
+  "ppo_params": {
+    "gamma": 0.95,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "max_grad_norm": 0.5,
+    "policy_kwargs": {
+      "net_arch": {
+        "pi_feat": [
+          128,
+          128
+        ],
+        "vf_feat": [
+          128,
+          128
+        ]
+      }
+    },
+    "learning_rate": 0.0003,
+    "ent_coef": 0.001,
+    "n_steps": 256,
+    "batch_size": 64,
+    "n_epochs": 10
+  },
+  "torch_version": "2.14.1+cu130",
+  "device": "cuda"
+}
